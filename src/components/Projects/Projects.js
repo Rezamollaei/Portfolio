@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 export const projectsData = [
+  ['Language_Learning_App', 'Vocabulary practice with lessons and quizzes.', 'https://github.com/Rezamollaei/Language_Learning_App'],
   ['Guess_my_Number', 'Number guessing game with helpful hints.', 'https://github.com/Rezamollaei/Guess_my_Number', 'https://guessmynumber.rezamollaei.dev/', 'https://github.com/user-attachments/assets/0d233239-2d3a-40fe-b1ce-a0e45dfd4fb4'],
     ['League_Maker', 'Generate sports leagues and match fixtures.', 'https://github.com/Rezamollaei/League_Maker_inprogress','https://leaguemaker.rezamollaei.dev/','https://github.com/user-attachments/assets/9fbcfa4c-6324-498d-8802-9c66eea9dce3'],
   ['Banking_programm', 'CLI banking simulator with accounts and transfers.', 'https://github.com/Rezamollaei/Banking_programm', 'https://banking.rezamollaei.dev/', 'https://github.com/user-attachments/assets/d0ed0dec-d0c7-4c04-8151-2b50fd8e30b3'],
@@ -13,7 +14,6 @@ export const projectsData = [
   ['Encode_Decode', 'Encode and decode messages with simple ciphers.', 'https://github.com/Rezamollaei/Encode_Decode'],
   ['File_handling', 'Practice file operations: read, write, update.', 'https://github.com/Rezamollaei/File_handling'],
   ['Hangman', 'Classic hangman word-guessing challenge.', 'https://github.com/Rezamollaei/Hangman'],
-  ['Language_Learning_App', 'Vocabulary practice with lessons and quizzes.', 'https://github.com/Rezamollaei/Language_Learning_App'],
   ['Need_to_learn', 'Curated list of topics and learning tasks.', 'https://github.com/Rezamollaei/Need_to_learn'],
   ['Need_to_learn2', 'Follow-up learning tracker with new topics.', 'https://github.com/Rezamollaei/Need_to_learn2'],
   ['PROJECT1', 'Starter project exploring core programming basics.', 'https://github.com/Rezamollaei/PROJECT1'],
